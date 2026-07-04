@@ -1,0 +1,60 @@
+D:\DashboardTraining\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.deps.json
+D:\DashboardTraining\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.dll
+D:\DashboardTraining\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.pdb
+D:\DashboardTraining\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.csproj.AssemblyReference.cache
+D:\DashboardTraining\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\DashboardTraining\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.AssemblyInfoInputs.cache
+D:\DashboardTraining\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.AssemblyInfo.cs
+D:\DashboardTraining\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.csproj.CoreCompileInputs.cache
+D:\DashboardTraining\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.dll
+D:\DashboardTraining\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\refint\Inventory.Domain.dll
+D:\DashboardTraining\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.pdb
+D:\DashboardTraining\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\ref\Inventory.Domain.dll
+D:\شصيشصي\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.deps.json
+D:\شصيشصي\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.dll
+D:\شصيشصي\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.pdb
+D:\شصيشصي\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.csproj.AssemblyReference.cache
+D:\شصيشصي\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\شصيشصي\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.AssemblyInfoInputs.cache
+D:\شصيشصي\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.AssemblyInfo.cs
+D:\شصيشصي\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.csproj.CoreCompileInputs.cache
+D:\شصيشصي\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.dll
+D:\شصيشصي\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\refint\Inventory.Domain.dll
+D:\شصيشصي\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.pdb
+D:\شصيشصي\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\ref\Inventory.Domain.dll
+D:\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.deps.json
+D:\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.dll
+D:\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.pdb
+D:\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.csproj.AssemblyReference.cache
+D:\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.AssemblyInfoInputs.cache
+D:\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.AssemblyInfo.cs
+D:\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.csproj.CoreCompileInputs.cache
+D:\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.dll
+D:\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\refint\Inventory.Domain.dll
+D:\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.pdb
+D:\Inventory.AdminMVC\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\ref\Inventory.Domain.dll
+D:\back-end.NET\Inventory.AdminMVC (3)\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.deps.json
+D:\back-end.NET\Inventory.AdminMVC (3)\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.dll
+D:\back-end.NET\Inventory.AdminMVC (3)\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.pdb
+D:\back-end.NET\Inventory.AdminMVC (3)\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.csproj.AssemblyReference.cache
+D:\back-end.NET\Inventory.AdminMVC (3)\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\back-end.NET\Inventory.AdminMVC (3)\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.AssemblyInfoInputs.cache
+D:\back-end.NET\Inventory.AdminMVC (3)\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.AssemblyInfo.cs
+D:\back-end.NET\Inventory.AdminMVC (3)\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.csproj.CoreCompileInputs.cache
+D:\back-end.NET\Inventory.AdminMVC (3)\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.dll
+D:\back-end.NET\Inventory.AdminMVC (3)\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\refint\Inventory.Domain.dll
+D:\back-end.NET\Inventory.AdminMVC (3)\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.pdb
+D:\back-end.NET\Inventory.AdminMVC (3)\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\ref\Inventory.Domain.dll
+D:\back-end.NET\ahmed saeed final project\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.deps.json
+D:\back-end.NET\ahmed saeed final project\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.dll
+D:\back-end.NET\ahmed saeed final project\Inventory.AdminMVC\Inventory.Domain\bin\Debug\net8.0\Inventory.Domain.pdb
+D:\back-end.NET\ahmed saeed final project\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.csproj.AssemblyReference.cache
+D:\back-end.NET\ahmed saeed final project\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\back-end.NET\ahmed saeed final project\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.AssemblyInfoInputs.cache
+D:\back-end.NET\ahmed saeed final project\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.AssemblyInfo.cs
+D:\back-end.NET\ahmed saeed final project\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.csproj.CoreCompileInputs.cache
+D:\back-end.NET\ahmed saeed final project\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.dll
+D:\back-end.NET\ahmed saeed final project\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\refint\Inventory.Domain.dll
+D:\back-end.NET\ahmed saeed final project\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\Inventory.Domain.pdb
+D:\back-end.NET\ahmed saeed final project\Inventory.AdminMVC\Inventory.Domain\obj\Debug\net8.0\ref\Inventory.Domain.dll
